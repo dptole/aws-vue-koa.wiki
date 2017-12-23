@@ -1,5 +1,3 @@
-Pre-requisites
-==============
 
 - Node.js v8+
 - Any browser that supports
