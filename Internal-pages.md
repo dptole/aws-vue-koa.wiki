@@ -2,6 +2,10 @@ On the dashboard you will be able to see your buckets
 
 <img src="http://dptole-misc.s3.amazonaws.com/images/avk/buckets.png" width="300">
 
+Here we have the about page
+
+<img src="http://dptole-misc.s3.amazonaws.com/images/avk/about.png" width="300">
+
 If you want more
 ================
 
