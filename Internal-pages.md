@@ -15,3 +15,5 @@ If you want more
 [deleting-file-url]: deleting-file
 [deleting-multiple-files-url]: deleting-multiple-files
 [updating-pwa-url]: updating-pwa
+[installing-pwa-url]: installing-pwa
+
