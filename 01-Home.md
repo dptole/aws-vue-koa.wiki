@@ -18,9 +18,9 @@ Check out the [internal pages][internal-pages-url].
 
 Open an issue if you think it is appropriate.
 
-[pre-requisites-url]: 2-pre-requisites
-[build-url]: 3-build
-[update-version-url]: 4-update-version
-[internal-pages-url]: 5-internal-pages
+[pre-requisites-url]: 02-pre-requisites
+[build-url]: 03-build
+[update-version-url]: 04-update-version
+[internal-pages-url]: 05-internal-pages
 [iam-url]: http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
 [pwa-url]: https://developers.google.com/web/progressive-web-apps/
