@@ -12,6 +12,7 @@ If you want more
 - [Inside the bucket][inside-bucket-url]
 - [Deleting one file][deleting-file-url]
 - [Deleting multiple files][deleting-multiple-files-url]
+- [Uploading files][uploading-files-url]
 - [Installing the PWA][installing-pwa-url]
 - [Updating the PWA][updating-pwa-url]
 
@@ -20,4 +21,4 @@ If you want more
 [deleting-multiple-files-url]: deleting-multiple-files
 [updating-pwa-url]: updating-pwa
 [installing-pwa-url]: installing-pwa
-
+[uploading-files-url]: uploading-files
