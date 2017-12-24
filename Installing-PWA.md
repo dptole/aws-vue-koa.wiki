@@ -27,7 +27,16 @@ And there you have it!
 Force the Add to Home screen event
 =================================
 
+There is always a plan B
+
 <img src="http://dptole-misc.s3.amazonaws.com/images/avk/pwa-homescreen-event.png" width="300">
+
+What now?
+=========
+
+After having the PWA installed you will have a mix of web/native experience
+
+<img src="http://dptole-misc.s3.amazonaws.com/images/avk/sidenav.png" width="300">
 
 [google-developers-url]: https://developers.google.com/web/fundamentals/app-install-banners/
 [google-developers-add-to-homescreen-url]: https://developers.google.com/web/tools/chrome-devtools/progressive-web-apps#add-to-homescreen
