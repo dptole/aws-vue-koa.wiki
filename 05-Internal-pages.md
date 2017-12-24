@@ -19,6 +19,6 @@ If you want more
 [inside-bucket-url]: 06-inside-bucket
 [deleting-file-url]: 07-deleting-file
 [deleting-multiple-files-url]: 08-deleting-multiple-files
-[updating-pwa-url]: 09-updating-pwa
+[updating-pwa-url]: 11-updating-pwa
 [installing-pwa-url]: 10-installing-pwa
-[uploading-files-url]: 11-uploading-files
+[uploading-files-url]: 09-uploading-files
