@@ -8,4 +8,4 @@ After clicking that button the app will
 - Update all service workers
 - Reload the page
 
-This will cause the service worker to issue the last version of all files... It's a personal project after all!
+This will cause the service worker to issue the last version of all files and store them in cache once again... It's a personal project after all!
