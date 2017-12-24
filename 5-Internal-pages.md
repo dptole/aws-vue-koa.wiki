@@ -16,9 +16,9 @@ If you want more
 - [Installing the PWA][installing-pwa-url]
 - [Updating the PWA][updating-pwa-url]
 
-[inside-bucket-url]: inside-bucket
-[deleting-file-url]: deleting-file
-[deleting-multiple-files-url]: deleting-multiple-files
-[updating-pwa-url]: updating-pwa
-[installing-pwa-url]: installing-pwa
-[uploading-files-url]: uploading-files
+[inside-bucket-url]: 06-inside-bucket
+[deleting-file-url]: 07-deleting-file
+[deleting-multiple-files-url]: 08-deleting-multiple-files
+[updating-pwa-url]: 09-updating-pwa
+[installing-pwa-url]: 10-installing-pwa
+[uploading-files-url]: 11-uploading-files
