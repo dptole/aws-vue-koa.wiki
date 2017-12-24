@@ -1,6 +1,6 @@
 Welcome to the aws-vue-koa wiki!
 
-Here you can get to know how to install this Progressive Web App in your device.
+Here you can get to know how to install this [Progressive Web App][pwa-url] in your device.
 
 - [Pre-requisites][pre-requisites-url]
 - [Build][build-url]
@@ -23,3 +23,4 @@ Open an issue if you think it is appropriate.
 [update-version-url]: update-version
 [internal-pages-url]: internal-pages
 [iam-url]: http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
+[pwa-url]: https://developers.google.com/web/progressive-web-apps/
