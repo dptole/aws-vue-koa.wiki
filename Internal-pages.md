@@ -3,6 +3,7 @@ On the dashboard you will be able to see your buckets
 <img src="http://dptole-misc.s3.amazonaws.com/images/avk/buckets.png" width="300">
 
 If you want more
+================
 
 - [Inside the bucket][inside-bucket-url]
 - [Deleting one file][deleting-file-url]
