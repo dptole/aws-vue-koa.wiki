@@ -10,9 +10,9 @@ $ ls frontend/src # YOUR FRONTEND SOURCE FILES
 components  css  fonts  images  index.html  js  manifest.json  service-worker.js
 $ npm i # INSTALL THE DEPENDENCIES
 
-... It take some time ...
+... It takes some time ...
 
-$ npm run gulp-watch-prod
+$ npm run gulp-watch-prod # CREATE THE FRONTEND BUILD
 > aws-vue-koa@1.0.0 gulp-watch-prod aws-vue-koa
 > gulp watch-prod
 
